@@ -1,0 +1,74 @@
+﻿body {
+     padding:0;
+     margin:0;
+    font-family: Arial, sans-serif;
+    background-color: burlywood;
+    
+}
+
+table {
+    border-spacing: 0; /*para que los datos esten pegados a las celda*/
+    border-collapse: collapse;
+    background-color:white;
+     }
+
+th {
+    border: solid 1px #ccc;
+    padding: 2px;
+    background-color: black;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+td {
+    border: solid 1px #ccc;
+    padding: 2px;
+}
+
+tr:nth-child(even){
+    background-color: #eee;
+}
+
+tr:nth-child(n+0),
+th:nth-child(n+0) {
+    text-align:center;
+}
+
+tbody tr:hover {
+    background-color: rgb(160,222,225) !important;
+}
+
+.gridview{
+    
+    
+
+
+}
+/* Estilos para los botones */
+ 
+
+        
+/* Estilos para los contenedores de fecha */
+.date-container {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 20px;
+    height: 206px;
+    width: 432px;
+}
+
+    .date-container label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .date-container .textbox-calendar {
+        display: inline-block;
+         vertical-align: top;
+        
+    }
+
+    .date-container .calendar {
+        margin-top: 5px; /* Espacio entre TextBox y Calendar */
+    }

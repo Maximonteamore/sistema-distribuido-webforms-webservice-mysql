@@ -1,0 +1,33 @@
+## Archivos y carpetas a ignorar en proyectos ASP.NET Web Forms (.NET Framework)
+
+# Configuraciones y archivos temporales de Visual Studio
+.vs/
+*.user
+*.suo
+
+# Carpetas de binarios y resultados de compilacion 
+bin/
+obj/
+TestResults/
+
+# Paquetes NuGet restaurados automáticamente
+packages/
+*.nupkg
+*.snupkg
+*.nuspec
+
+# Archivos de publicacion
+*.Publish.xml
+
+# Archivos temporales del sistema
+Thumbs.db
+*.tmp
+*.bak
+*.log
+.DS_Store
+
+# Archivos de configuracion local
+*.dbmdl
+*.sqlite
+*.mdf
+*.ldf
